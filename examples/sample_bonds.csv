@@ -1,0 +1,5 @@
+bond_id,face_value,coupon_rate,frequency,issue_date,maturity_date,settlement_date,day_count,yield_rate,market_price,base_demand,reference_price,elasticity_coefficient,discount_curve
+CORP-REF-3Y,1000,0.10,1,2026-01-01,2029-01-01,2026-01-01,30/360,0.08,,1000,1000,-1.5,
+GSEC-CURVE-5Y,1000,0.0725,2,2026-01-01,2031-01-01,2026-04-15,ACT/365,,,5000,1000,-1.2,1.0:0.065;3.0:0.070;5.0:0.075
+IMPLIED-YTM-2Y,1000,0.08,2,2026-01-01,2028-01-01,2026-01-01,30/360,,1018.50,,,,
+ZERO-TBILL-1Y,1000,0,0,2026-01-01,2027-01-01,2026-01-01,ACT/360,0.065,,,,,

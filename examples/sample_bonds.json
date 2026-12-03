@@ -1,0 +1,62 @@
+{
+  "bonds": [
+    {
+      "bond_id": "CORP-REF-3Y",
+      "face_value": "1000",
+      "coupon_rate": "0.10",
+      "frequency": 1,
+      "issue_date": "2026-01-01",
+      "maturity_date": "2029-01-01",
+      "settlement_date": "2026-01-01",
+      "day_count": "30/360",
+      "yield_rate": "0.08",
+      "demand_elasticity": {
+        "base_demand": "1000",
+        "reference_price": "1000",
+        "elasticity_coefficient": "-1.5"
+      }
+    },
+    {
+      "bond_id": "GSEC-CURVE-5Y",
+      "face_value": "1000",
+      "coupon_rate": "0.0725",
+      "frequency": 2,
+      "issue_date": "2026-01-01",
+      "maturity_date": "2031-01-01",
+      "settlement_date": "2026-04-15",
+      "day_count": "ACT/365",
+      "discount_curve": [
+        {"tenor_years": "1.0", "zero_rate": "0.065"},
+        {"tenor_years": "3.0", "zero_rate": "0.070"},
+        {"tenor_years": "5.0", "zero_rate": "0.075"}
+      ],
+      "demand_elasticity": {
+        "base_demand": "5000",
+        "reference_price": "1000",
+        "elasticity_coefficient": "-1.2"
+      }
+    },
+    {
+      "bond_id": "IMPLIED-YTM-2Y",
+      "face_value": "1000",
+      "coupon_rate": "0.08",
+      "frequency": 2,
+      "issue_date": "2026-01-01",
+      "maturity_date": "2028-01-01",
+      "settlement_date": "2026-01-01",
+      "day_count": "30/360",
+      "market_price": "1018.50"
+    },
+    {
+      "bond_id": "ZERO-TBILL-1Y",
+      "face_value": "1000",
+      "coupon_rate": "0",
+      "frequency": 0,
+      "issue_date": "2026-01-01",
+      "maturity_date": "2027-01-01",
+      "settlement_date": "2026-01-01",
+      "day_count": "ACT/360",
+      "yield_rate": "0.065"
+    }
+  ]
+}
